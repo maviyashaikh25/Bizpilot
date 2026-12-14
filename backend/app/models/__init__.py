@@ -1,4 +1,5 @@
 from app.db.base import Base
+from app.models.agent import AgentRun, Conversation, Message
 from app.models.identity import Business, BusinessMember, User
 from app.models.knowledge import KnowledgeChunk, KnowledgeDocument
 from app.models.salon import (
@@ -27,4 +28,7 @@ __all__ = [
     "AuditEvent",
     "KnowledgeDocument",
     "KnowledgeChunk",
+    "Conversation",
+    "Message",
+    "AgentRun",
 ]

@@ -48,3 +48,7 @@ fastembed_cache/
 .idea/
 .DS_Store
 Thumbs.db
+
+
+# test 
+backend/tests/

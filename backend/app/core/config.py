@@ -38,6 +38,11 @@ class Settings(BaseSettings):
     gemini_api_key: str = ""
     max_upload_bytes: int = 5 * 1024 * 1024  # 5 MB
 
+    # Agent Budgets & Guardrails
+    max_agent_steps: int = 10
+    max_agent_tool_calls: int = 5
+    agent_wall_clock_seconds: float = 25.0
+
     @property
     def cors_origin_list(self) -> list[str]:
         return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
